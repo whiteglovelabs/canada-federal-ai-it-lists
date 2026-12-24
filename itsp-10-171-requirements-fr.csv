@@ -1,0 +1,99 @@
+﻿Numéro,Exigence,Famille,Au niveau 1,Valeurs non fixées
+03.01.01,Gestion des comptes,Contrôle d’accès,Oui,6
+03.01.02,Application de l’accès,Contrôle d’accès,Oui,0
+03.01.03,Application du contrôle de flux d’information,Contrôle d’accès,,0
+03.01.04,Séparation des tâches,Contrôle d’accès,,0
+03.01.05,Droit d’accès minimal,Contrôle d’accès,,3
+03.01.06,Droit d’accès minimal − Comptes privilégiés,Contrôle d’accès,,1
+03.01.07,Droit d’accès minimal − Fonctions privilégiées,Contrôle d’accès,,0
+03.01.08,Tentatives d’ouverture de session infructueuses,Contrôle d’accès,,3
+03.01.09,Avis d’utilisation système,Contrôle d’accès,,0
+03.01.10,Verrouillage d’appareil,Contrôle d’accès,,1
+03.01.11,Fin de session,Contrôle d’accès,,1
+03.01.12,Accès à distance,Contrôle d’accès,,0
+03.01.16,Accès sans fil,Contrôle d’accès,,0
+03.01.18,Contrôle d’accès pour les appareils mobiles,Contrôle d’accès,,0
+03.01.20,Utilisation de systèmes externes,Contrôle d’accès,Oui,1
+03.01.22,Contenu à accès public,Contrôle d’accès,Oui,0
+03.02.01,Formation et sensibilisation en matière de sécurité,Sensibilisation et formation,,4
+03.02.02,Formation selon le rôle,Sensibilisation et formation,,4
+03.03.01,Journalisation d’événements,Vérification et responsabilité,,2
+03.03.02,Contenu des enregistrements de vérification,Vérification et responsabilité,,0
+03.03.03,Génération d’enregistrements de vérification,Vérification et responsabilité,,0
+03.03.04,Intervention en cas de défaillance du processus de journalisation des données de vérification,Vérification et responsabilité,,2
+03.03.05,"Examen, analyse et production de rapports liés aux enregistrements de vérification",Vérification et responsabilité,,1
+03.03.06,Réduction des enregistrements de vérification et génération de rapports,Vérification et responsabilité,,0
+03.03.07,Horodatage,Vérification et responsabilité,,1
+03.03.08,Protection de l’information de vérification,Vérification et responsabilité,,0
+03.04.01,Configuration de référence,Gestion des configurations,,1
+03.04.02,Paramètres de configuration,Gestion des configurations,,1
+03.04.03,Contrôle des changements de configuration,Gestion des configurations,,0
+03.04.04,Analyses des répercussions,Gestion des configurations,,0
+03.04.05,Restriction d’accès pour les changements,Gestion des configurations,,0
+03.04.06,Fonctionnalité minimale,Gestion des configurations,,2
+03.04.08,Logiciels autorisés − Autorisation par exception,Gestion des configurations,,1
+03.04.10,Inventaire des composants du système,Gestion des configurations,,1
+03.04.11,Emplacement de l’information,Gestion des configurations,,0
+03.04.12,Configuration des systèmes et des composants pour des zones à risque élevé,Gestion des configurations,,2
+03.05.01,"Identification, authentification et réauthentification des utilisatrices et utilisateurs",Identification et authentification,Oui,1
+03.05.02,Identification et authentification des dispositifs,Identification et authentification,Oui,1
+03.05.03,Authentification multifacteur,Identification et authentification,Oui,0
+03.05.04,Authentification résistant à la réinsertion,Identification et authentification,,0
+03.05.05,Gestion des identifiants,Identification et authentification,,2
+03.05.07,Gestion des mots de passe,Identification et authentification,,2
+03.05.11,Rétroaction d’authentification,Identification et authentification,,0
+03.05.12,Gestion des authentifiants,Identification et authentification,,2
+03.06.01,Traitement des incidents,Intervention en cas d’incident,,0
+03.06.02,"Surveillance des incidents, signalement des incidents et assistance en cas d’incident",Intervention en cas d’incident,,2
+03.06.03,Tests d’intervention en cas d’incident,Intervention en cas d’incident,,1
+03.06.04,Formation d’intervention en cas d’incident,Intervention en cas d’incident,,4
+03.06.05,Plan d’intervention en cas d’incident,Intervention en cas d’incident,,0
+03.07.04,Outils de maintenance,Maintenance,,0
+03.07.05,Maintenance non locale,Maintenance,,0
+03.07.06,Personnel de maintenance,Maintenance,,0
+03.08.01,Rangement des supports,Protection des supports,,0
+03.08.02,Accès aux supports,Protection des supports,,0
+03.08.03,Nettoyage des supports,Protection des supports,Oui,0
+03.08.04,Marquage des supports,Protection des supports,,0
+03.08.05,Transport des supports,Protection des supports,,0
+03.08.07,Utilisation des supports,Protection des supports,,1
+03.08.09,Sauvegarde du système − Protection cryptographique,Protection des supports,,0
+03.09.01,Filtrage de sécurité du personnel,Sécurité du personnel,,1
+03.09.02,Cessation d’emploi et mutation de personnel,Sécurité du personnel,,1
+03.10.01,Autorisations d’accès physique,Protection physique,Oui,1
+03.10.02,Surveillance de l’accès physique,Protection physique,,2
+03.10.06,Autres lieux de travail,Protection physique,,1
+03.10.07,Contrôle d’accès physique,Protection physique,Oui,0
+03.10.08,Contrôle d’accès pour la transmission,Protection physique,,0
+03.11.01,Évaluation des risques,Évaluation des risques,,1
+03.11.02,Surveillance et balayage des vulnérabilités,Évaluation des risques,,3
+03.11.04,Réponse aux risques,Évaluation des risques,,0
+03.12.01,Évaluation de sécurité,Évaluation de sécurité et surveillance,,1
+03.12.02,Plans d’action et des jalons,Évaluation de sécurité et surveillance,,0
+03.12.03,Surveillance continue,Évaluation de sécurité et surveillance,,0
+03.12.05,Échange d’information,Évaluation de sécurité et surveillance,,2
+03.13.01,Protection de périmètre,Protection des systèmes et des communications,Oui,0
+03.13.04,Information dans les ressources système partagées,Protection des systèmes et des communications,,0
+03.13.06,Communications réseau − Refus par défaut et autorisation par exception,Protection des systèmes et des communications,,0
+03.13.08,Confidentialité lors de la transmission et du stockage,Protection des systèmes et des communications,,0
+03.13.09,Déconnexion réseau,Protection des systèmes et des communications,,1
+03.13.10,Établissement et gestion des clés cryptographiques,Protection des systèmes et des communications,,1
+03.13.11,Protection cryptographique,Protection des systèmes et des communications,,1
+03.13.12,Applications et appareils informatiques collaboratifs,Protection des systèmes et des communications,,1
+03.13.13,Code mobile,Protection des systèmes et des communications,,0
+03.13.15,Authenticité des sessions,Protection des systèmes et des communications,,0
+03.14.01,Correction des défauts,Intégrité de l’information et des systèmes,Oui,1
+03.14.02,Protection contre les programmes malveillants,Intégrité de l’information et des systèmes,Oui,1
+03.14.03,"Alertes, avis et directives de sécurité",Intégrité de l’information et des systèmes,,0
+03.14.06,Surveillance du système,Intégrité de l’information et des systèmes,,0
+03.14.08,Gestion et conservation de l’information,Intégrité de l’information et des systèmes,,0
+03.14.09,Poste de travail administratif dédié,Intégrité de l’information et des systèmes,,0
+03.15.01,Politiques et procédures,Planification,,1
+03.15.02,Plan de sécurité du système,Planification,,1
+03.15.03,Règles de conduite,Planification,,1
+03.16.01,Principes d’ingénierie de la sécurité,Acquisition des systèmes et des services,,1
+03.16.02,Composants système non pris en charge,Acquisition des systèmes et des services,,0
+03.16.03,Services de systèmes externes,Acquisition des systèmes et des services,,1
+03.17.01,Plan de gestion des risques liés à la chaîne d’approvisionnement,Gestion des risques liés à la chaîne d’approvisionnement,,1
+03.17.02,"Stratégies, outils et méthodes d’acquisition",Gestion des risques liés à la chaîne d’approvisionnement,,0
+03.17.03,Exigences et processus de la chaîne d’approvisionnement,Gestion des risques liés à la chaîne d’approvisionnement,,1
