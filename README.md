@@ -44,6 +44,10 @@ Federal IT contracts of $100,000 or more, amendments included, with an end date 
 
 What the list shows: [when federal IT contracts end](https://www.whiteglovelabs.ai/insights/federal-it-contract-end-dates?utm_source=github&utm_medium=repository&utm_campaign=marketing-55).
 
+## How many firms bid on federal contracts
+
+Not a file but a free page, in English and French: pick one of 42 trades and see how many firms usually bid, what contracts are worth, who buys, who wins and what is open. Of the open competitions since 2022 that publish their number of bids, 41% drew one: [How many firms bid?](https://www.whiteglovelabs.ai/federal-contracts?utm_source=github&utm_medium=repository&utm_campaign=company-3150).
+
 ## Licence
 
 Contains information licensed under the [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada), from the Treasury Board of Canada Secretariat and the institutions named in the files. The Quebec list is made from data of the Système électronique d’appel d’offres (SEAO), Secrétariat du Conseil du trésor du Québec, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); we counted and grouped it. Our compilation is under [CC BY 4.0](LICENSE): use it for anything and name WhiteGlove Labs. Neither government has endorsed this work.
