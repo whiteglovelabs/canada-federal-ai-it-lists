@@ -1,0 +1,99 @@
+﻿Number,Requirement,Family,In Level 1,Values left open
+03.01.01,Account management,Access control,Yes,6
+03.01.02,Access enforcement,Access control,Yes,0
+03.01.03,Information flow enforcement,Access control,,0
+03.01.04,Separation of duties,Access control,,0
+03.01.05,Least privilege,Access control,,3
+03.01.06,Least privilege – privileged accounts,Access control,,1
+03.01.07,Least privilege – privileged functions,Access control,,0
+03.01.08,Unsuccessful logon attempts,Access control,,3
+03.01.09,System use notification,Access control,,0
+03.01.10,Device lock,Access control,,1
+03.01.11,Session termination,Access control,,1
+03.01.12,Remote access,Access control,,0
+03.01.16,Wireless access,Access control,,0
+03.01.18,Access control for mobile devices,Access control,,0
+03.01.20,Use of external systems,Access control,Yes,1
+03.01.22,Publicly accessible content,Access control,Yes,0
+03.02.01,Literacy training and awareness,Awareness and training,,4
+03.02.02,Role-based training,Awareness and training,,4
+03.03.01,Event logging,Audit and accountability,,2
+03.03.02,Audit record content,Audit and accountability,,0
+03.03.03,Audit record generation,Audit and accountability,,0
+03.03.04,Response to audit logging process failures,Audit and accountability,,2
+03.03.05,"Audit record review, analysis, and reporting",Audit and accountability,,1
+03.03.06,Audit record reduction and report generation,Audit and accountability,,0
+03.03.07,Time stamps,Audit and accountability,,1
+03.03.08,Protection of audit information,Audit and accountability,,0
+03.04.01,Baseline configuration,Configuration management,,1
+03.04.02,Configuration settings,Configuration management,,1
+03.04.03,Configuration change control,Configuration management,,0
+03.04.04,Impact analyses,Configuration management,,0
+03.04.05,Access restrictions for change,Configuration management,,0
+03.04.06,Least functionality,Configuration management,,2
+03.04.08,Authorized software – allow by exception,Configuration management,,1
+03.04.10,System component inventory,Configuration management,,1
+03.04.11,Information location,Configuration management,,0
+03.04.12,System and component configuration for high-risk areas,Configuration management,,2
+03.05.01,"User identification, authentication, and re-authentication",Identification and authentication,Yes,1
+03.05.02,Device identification and authentication,Identification and authentication,Yes,1
+03.05.03,Multi-factor authentication,Identification and authentication,Yes,0
+03.05.04,Replay-resistant authentication,Identification and authentication,,0
+03.05.05,Identifier management,Identification and authentication,,2
+03.05.07,Password management,Identification and authentication,,2
+03.05.11,Authentication feedback,Identification and authentication,,0
+03.05.12,Authenticator management,Identification and authentication,,2
+03.06.01,Incident handling,Incident response,,0
+03.06.02,"Incident monitoring, reporting, and response assistance",Incident response,,2
+03.06.03,Incident response testing,Incident response,,1
+03.06.04,Incident response training,Incident response,,4
+03.06.05,Incident response plan,Incident response,,0
+03.07.04,Maintenance tools,Maintenance,,0
+03.07.05,Non-local maintenance,Maintenance,,0
+03.07.06,Maintenance personnel,Maintenance,,0
+03.08.01,Media storage,Media protection,,0
+03.08.02,Media access,Media protection,,0
+03.08.03,Media sanitization,Media protection,Yes,0
+03.08.04,Media marking,Media protection,,0
+03.08.05,Media transport,Media protection,,0
+03.08.07,Media use,Media protection,,1
+03.08.09,System backup – cryptographic protection,Media protection,,0
+03.09.01,Personnel screening,Personnel security,,1
+03.09.02,Personnel termination and transfer,Personnel security,,1
+03.10.01,Physical access authorizations,Physical protection,Yes,1
+03.10.02,Monitoring physical access,Physical protection,,2
+03.10.06,Alternate work site,Physical protection,,1
+03.10.07,Physical access control,Physical protection,Yes,0
+03.10.08,Access control for transmission,Physical protection,,0
+03.11.01,Risk assessment,Risk assessment,,1
+03.11.02,Vulnerability monitoring and scanning,Risk assessment,,3
+03.11.04,Risk response,Risk assessment,,0
+03.12.01,Security assessment,Security assessment and monitoring,,1
+03.12.02,Plan of action and milestones,Security assessment and monitoring,,0
+03.12.03,Continuous monitoring,Security assessment and monitoring,,0
+03.12.05,Information exchange,Security assessment and monitoring,,2
+03.13.01,Boundary protection,System and communications protection,Yes,0
+03.13.04,Information in shared system resources,System and communications protection,,0
+03.13.06,Network communications – deny by default – allow by exception,System and communications protection,,0
+03.13.08,Transmission and storage confidentiality,System and communications protection,,0
+03.13.09,Network disconnect,System and communications protection,,1
+03.13.10,Cryptographic key establishment and management,System and communications protection,,1
+03.13.11,Cryptographic protection,System and communications protection,,1
+03.13.12,Collaborative computing devices and applications,System and communications protection,,1
+03.13.13,Mobile code,System and communications protection,,0
+03.13.15,Session authenticity,System and communications protection,,0
+03.14.01,Flaw remediation,System and information integrity,Yes,1
+03.14.02,Malicious code protection,System and information integrity,Yes,1
+03.14.03,"Security alerts, advisories, and directives",System and information integrity,,0
+03.14.06,System monitoring,System and information integrity,,0
+03.14.08,Information management and retention,System and information integrity,,0
+03.14.09,Dedicated administration workstation,System and information integrity,,0
+03.15.01,Policy and procedures,Planning,,1
+03.15.02,System security plan,Planning,,1
+03.15.03,Rules of behaviour,Planning,,1
+03.16.01,Security engineering principles,System and services acquisition,,1
+03.16.02,Unsupported system components,System and services acquisition,,0
+03.16.03,External system services,System and services acquisition,,1
+03.17.01,Supply chain risk management plan,Supply chain risk management,,1
+03.17.02,"Acquisition strategies, tools, and methods",Supply chain risk management,,0
+03.17.03,Supply chain requirements and processes,Supply chain risk management,,1

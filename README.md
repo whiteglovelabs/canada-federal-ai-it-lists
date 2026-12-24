@@ -1,8 +1,24 @@
-# Two lists on federal AI and IT in Canada
+# Federal AI, IT contracts and CPCSC in Canada: four free lists
 
 Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from public federal records. English and French files hold the same rows, in UTF-8.
 
-*Deux listes tirées des dossiers publics fédéraux. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
+*Quatre listes tirées des dossiers publics fédéraux. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
+
+## 98 requirements of ITSP.10.171 (CPCSC Level 2)
+
+`itsp-10-171-requirements-en.csv`, `itsp-10-171-requirements-fr.csv`
+
+Every requirement of [ITSP.10.171](https://www.cyber.gc.ca/en/guidance/protecting-specified-information-non-government-canada-systems-and-organizations-itsp10171), second release, the standard behind Level 2 of the Canadian Program for Cyber Security Certification: number, title, family, whether it belongs to Level 1 (13 do), and how many values the standard leaves open (50 requirements leave 80 values open). Read on December 24, 2026. The numbers and titles are those of the Canadian Centre for Cyber Security; the text that binds is the standard, and this list is neither its advice nor a certification.
+
+How to use it, and the same list as a sheet with columns for your values, status and evidence: [the ITSP.10.171 checklist](https://www.whiteglovelabs.ai/insights/itsp-10-171-checklist?utm_source=github&utm_medium=repository&utm_campaign=marketing-97).
+
+## 246 suppliers on the AI Source List
+
+`ai-source-list-suppliers-en.csv`, `ai-source-list-suppliers-fr.csv`
+
+Every firm on [Canada's AI Source List](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/list-interested-artificial-intelligence-ai-suppliers.html), page dated December 1, 2026, with its band and the federal contracts disclosed under its name: how many, how many since July 2019, and the date of the latest. The match is by name, so a firm that sells under another name can show none. WhiteGlove Labs is on the list (Band 3).
+
+What the list shows: [one public contract cites the AI Source List](https://www.whiteglovelabs.ai/insights/ai-source-list-contracts?utm_source=github&utm_medium=repository&utm_campaign=marketing-94).
 
 ## 42 Algorithmic Impact Assessments
 
