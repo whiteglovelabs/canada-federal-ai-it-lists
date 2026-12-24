@@ -1,0 +1,45 @@
+﻿code,trade,tenders awarded,bids,median bids per tender,tenders with one bid,bids from outside Quebec,tenders won by an outside firm (all or part),one-winner tenders where both sides bid,"of those, won by an outside firm",wins expected at even chances
+C01,Buildings,6866,31044,4,682,53,21,44,14,14.0
+C02,Civil engineering works,5814,27546,4,450,6,1,5,0,1.4
+G1,Aerospace,20,35,2,9,8,4,6,2,2.8
+G10,Electrical and electronic products,365,1177,3,60,41,19,24,8,6.9
+G11,Energy,167,437,2,35,9,4,5,0,1.4
+G12,"Engines, turbines and components",94,214,2,28,10,6,6,4,2.3
+G13,Finished goods,340,1055,3,63,22,8,9,3,3.7
+G14,"Fire fighting, security and safety equipment",269,677,2,85,35,17,22,8,8.9
+G15,Food,139,344,2,50,7,5,1,1,0.5
+G16,Food preparation and serving equipment,68,198,3,14,19,9,12,4,4.0
+G17,Furniture,350,1186,3,56,27,15,14,4,4.5
+G18,Industrial equipment,294,825,2,101,53,30,31,13,12.6
+G19,Machinery and tools,374,954,2,115,30,13,19,6,8.2
+G2,Air conditioning and refrigeration equipment,120,231,2,52,5,5,1,1,0.5
+G20,Marine,32,79,2,13,5,4,4,3,1.2
+G21,"Medical supplies, equipment and pharmaceuticals",615,2162,2,132,1159,407,177,97,89.3
+G22,Miscellaneous goods,140,416,3,26,6,3,3,1,0.9
+G23,Office equipment,36,107,2,11,19,9,6,1,1.8
+G24,Stationery and office supplies,53,155,2,10,14,5,8,2,2.5
+G25,Prefabricated structures,49,122,2,6,2,1,0,0,0.0
+G27,Scientific instruments,361,660,2,163,354,205,71,39,36.8
+G28,Special purpose vehicles,1138,2609,2,423,35,19,24,11,9.3
+G30,Textiles and clothing,154,592,3,20,60,13,39,11,10.9
+G31,Transportation equipment and spare parts,452,1109,2,152,89,44,12,4,4.8
+G4,Chemicals and chemical specialties,309,866,2,84,81,40,35,16,14.4
+G5,"Communication, detection and fibre optics",88,261,3,18,20,9,12,5,4.7
+G6,Construction materials,677,2342,2,156,27,12,15,3,5.3
+G7,Toiletries,20,91,4,2,12,3,4,1,1.2
+G8,Computer hardware and software,921,2869,3,190,287,105,193,63,60.4
+S10,Custodial and related services,164,989,4,18,11,7,5,1,1.1
+S11,Financial and related services,277,634,2,77,36,15,29,11,10.3
+S13,"Professional, administrative and management support services",513,2385,3,89,31,11,20,5,5.6
+S14,Utilities and public services,1969,5852,2,449,16,6,11,1,2.9
+S15,"Communication, photography, mapping, printing and publishing services",352,1539,3,58,71,27,40,10,9.9
+S16,Education and training services,63,201,2,22,3,2,1,0,0.5
+S17,"Transportation, travel and relocation services",741,2772,3,177,28,17,8,4,2.6
+S2,Special studies and analyses,119,466,3,20,7,4,5,2,1.1
+S3,Architecture and engineering services,2364,12303,4,240,21,9,8,2,2.4
+S4,Information processing and related telecommunications services,912,5922,4,144,77,32,55,17,17.1
+S5,Environmental services,839,2949,3,151,13,3,8,0,2.0
+S6,Natural resources services,489,1945,3,80,2,2,1,1,0.2
+S7,Health and social services,250,1795,3,56,16,9,10,3,2.5
+S8,"Quality control, testing, inspection and technical representatives",312,1114,3,51,15,5,12,2,4.0
+S9,"Maintenance, repair, modification and installation of goods and equipment",2434,10124,3,448,60,26,46,15,16.5

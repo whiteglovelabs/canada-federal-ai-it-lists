@@ -1,8 +1,8 @@
-# Federal AI, IT contracts and CPCSC in Canada: four free lists
+# Federal AI, IT contracts and CPCSC in Canada, and who bids in Quebec: five free lists
 
-Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from public federal records. English and French files hold the same rows, in UTF-8.
+Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from public records. English and French files hold the same rows, in UTF-8.
 
-*Quatre listes tirées des dossiers publics fédéraux. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
+*Cinq listes tirées de dossiers publics. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
 
 ## 98 requirements of ITSP.10.171 (CPCSC Level 2)
 
@@ -19,6 +19,14 @@ How to use it, and the same list as a sheet with columns for your values, status
 Every firm on [Canada's AI Source List](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/list-interested-artificial-intelligence-ai-suppliers.html), page dated December 1, 2026, with its band and the federal contracts disclosed under its name: how many, how many since July 2019, and the date of the latest. The match is by name, so a firm that sells under another name can show none. WhiteGlove Labs is on the list (Band 3).
 
 What the list shows: [one public contract cites the AI Source List](https://www.whiteglovelabs.ai/insights/ai-source-list-contracts?utm_source=github&utm_medium=repository&utm_campaign=marketing-94).
+
+## Who bids on Quebec public tenders, by trade
+
+`quebec-tenders-by-trade-en.csv`, `quebec-tenders-by-trade-fr.csv`
+
+For 44 trades of Quebec's tender system (SEAO): tenders awarded from June 2024 to November 2026, bids, how often one firm alone bid, bids from firms with an address outside Quebec, and how often those won where both sides bid, beside what an even chance for each bidder would give. Open calls for tenders only, counted on December 24, 2026 from the [monthly open files](https://open.canada.ca/data/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5). A national firm that gave its Quebec office counts as a Quebec firm. The English trade names are ours. Trades with fewer than 20 tenders, and three the files leave without a clear name, are left out.
+
+What the list shows: [outside firms rarely bid in Quebec, and win their even share when they do](https://www.whiteglovelabs.ai/insights/quebec-tenders-from-outside?utm_source=github&utm_medium=repository&utm_campaign=marketing-98).
 
 ## 42 Algorithmic Impact Assessments
 
@@ -38,6 +46,6 @@ What the list shows: [when federal IT contracts end](https://www.whiteglovelabs.
 
 ## Licence
 
-Contains information licensed under the [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada), from the Treasury Board of Canada Secretariat and the institutions named in the files. Our compilation is under [CC BY 4.0](LICENSE): use it for anything and name WhiteGlove Labs. The Government of Canada has not endorsed this work.
+Contains information licensed under the [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada), from the Treasury Board of Canada Secretariat and the institutions named in the files. The Quebec list is made from data of the Système électronique d’appel d’offres (SEAO), Secrétariat du Conseil du trésor du Québec, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); we counted and grouped it. Our compilation is under [CC BY 4.0](LICENSE): use it for anything and name WhiteGlove Labs. Neither government has endorsed this work.
 
 An error in a row? Please open an issue.
