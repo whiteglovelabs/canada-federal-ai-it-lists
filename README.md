@@ -1,8 +1,8 @@
-# Federal AI, IT contracts and CPCSC in Canada, and who bids in Quebec: five free lists
+# Federal AI, IT contracts, CPCSC and OSFI E-23 in Canada, and who bids in Quebec: six free lists
 
-Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from public records. English and French files hold the same rows, in UTF-8.
+Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from public records; the E-23 inventory is a sample of our own. English and French files hold the same rows, in UTF-8.
 
-*Cinq listes tirées de dossiers publics. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
+*Cinq listes tirées de dossiers publics et un exemple d'inventaire E-23. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
 
 ## 98 requirements of ITSP.10.171 (CPCSC Level 2)
 
@@ -11,6 +11,14 @@ Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from publ
 Every requirement of [ITSP.10.171](https://www.cyber.gc.ca/en/guidance/protecting-specified-information-non-government-canada-systems-and-organizations-itsp10171), second release, the standard behind Level 2 of the Canadian Program for Cyber Security Certification: number, title, family, whether it belongs to Level 1 (13 do), and how many values the standard leaves open (50 requirements leave 80 values open). Read on December 24, 2026. The numbers and titles are those of the Canadian Centre for Cyber Security; the text that binds is the standard, and this list is neither its advice nor a certification.
 
 How to use it, and the same list as a sheet with columns for your values, status and evidence: [the ITSP.10.171 checklist](https://www.whiteglovelabs.ai/insights/itsp-10-171-checklist?utm_source=github&utm_medium=repository&utm_campaign=marketing-97).
+
+## An AI model inventory for OSFI Guideline E-23
+
+`osfi-e-23-ai-model-inventory-en.csv`, `osfi-e-23-ai-model-inventory-fr.csv`
+
+The 17 fields that Appendix 1 of [Guideline E-23](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/guideline-e-23-model-risk-management-2027) tracks for a model, in force on May 1, 2027 for banks and insurers that OSFI regulates, with eight sample AI systems: an office assistant, a card fraud score, a public chat, resume screening, underwriting triage, a code assistant, a claims reader and a room booking assistant. The systems and their ratings are samples we wrote. Blank cells show what a vendor or an owner still has to answer.
+
+The same inventory as a workbook that works out the rating, the missing fields and the late reviews: [the OSFI E-23 model inventory template](https://www.whiteglovelabs.ai/insights/osfi-e-23-readiness-checklist?utm_source=github&utm_medium=repository&utm_campaign=company-2840). For agents: [what Guideline E-23 means for AI agents](https://www.whiteglovelabs.ai/insights/osfi-e-23-model-risk-for-ai-agents?utm_source=github&utm_medium=repository&utm_campaign=marketing-100).
 
 ## 246 suppliers on the AI Source List
 
@@ -47,6 +55,14 @@ What the list shows: [when federal IT contracts end](https://www.whiteglovelabs.
 ## How many firms bid on federal contracts
 
 Not a file but a free page, in English and French: pick one of 42 trades and see how many firms usually bid, what contracts are worth, who buys, who wins and what is open. Of the open competitions since 2022 that publish their number of bids, 41% drew one: [How many firms bid?](https://www.whiteglovelabs.ai/federal-contracts?utm_source=github&utm_medium=repository&utm_campaign=company-3150).
+
+## Free pages that go with the lists
+
+- [When does an AI assistant need an Algorithmic Impact Assessment?](https://www.whiteglovelabs.ai/insights/when-does-an-ai-assistant-trigger-an-aia?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
+- [An example statement of work for a six-week AI pilot](https://www.whiteglovelabs.ai/insights/procurement-ready-ai-pilot-statement-of-work?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
+- [Which federal departments already use an AI system like yours](https://www.whiteglovelabs.ai/insights/what-the-federal-ai-register-shows?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
+- [Government of Canada AI tenders open now](https://www.whiteglovelabs.ai/open-bids?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
+- [Which AI agent deployment platforms can run in Canada](https://www.whiteglovelabs.ai/insights/ai-agent-deployment-platform?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
 
 ## Licence
 
