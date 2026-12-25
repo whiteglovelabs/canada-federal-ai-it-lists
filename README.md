@@ -4,6 +4,14 @@ Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from publ
 
 *Cinq listes tirées de dossiers publics et un exemple d'inventaire E-23. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
 
+## Federal AI, data and cloud tenders open now
+
+![open today](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fwww.whiteglovelabs.ai%2Fembed%2Fopen-bids.xml%3Fline%3Dai-data-and-cloud%26lang%3Den%26by%3Dgithub&query=count%28%2F%2Fitem%29&label=open%20today&color=1450a3)
+
+Not a file, since it changes every day: [the notices open today](https://www.whiteglovelabs.ai/open-bids/ai-data-and-cloud?utm_source=github&utm_medium=embed&utm_campaign=pursuit-iq-666), each with the buyer, the closing date, who can bid and the official notice. [The other lines of work](https://www.whiteglovelabs.ai/open-bids?utm_source=github&utm_medium=embed&utm_campaign=pursuit-iq-666) have their own page, and each has an [RSS feed](https://www.whiteglovelabs.ai/embed/open-bids.xml?line=ai-data-and-cloud&lang=en&by=github).
+
+*En français : [les avis ouverts aujourd'hui](https://www.whiteglovelabs.ai/fr/appels-ouverts/ia-donnees-et-infonuagique?utm_source=github&utm_medium=embed&utm_campaign=pursuit-iq-666).*
+
 ## 98 requirements of ITSP.10.171 (CPCSC Level 2)
 
 `itsp-10-171-requirements-en.csv`, `itsp-10-171-requirements-fr.csv`
@@ -61,7 +69,6 @@ Not a file but a free page, in English and French: pick one of 42 trades and see
 - [When does an AI assistant need an Algorithmic Impact Assessment?](https://www.whiteglovelabs.ai/insights/when-does-an-ai-assistant-trigger-an-aia?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
 - [An example statement of work for a six-week AI pilot](https://www.whiteglovelabs.ai/insights/procurement-ready-ai-pilot-statement-of-work?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
 - [Which federal departments already use an AI system like yours](https://www.whiteglovelabs.ai/insights/what-the-federal-ai-register-shows?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
-- [Government of Canada AI tenders open now](https://www.whiteglovelabs.ai/open-bids?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
 - [Which AI agent deployment platforms can run in Canada](https://www.whiteglovelabs.ai/insights/ai-agent-deployment-platform?utm_source=github&utm_medium=repository&utm_campaign=marketing-100)
 
 ## Licence
