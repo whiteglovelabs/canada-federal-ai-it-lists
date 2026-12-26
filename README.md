@@ -1,8 +1,8 @@
-# Federal AI, IT contracts, CPCSC and OSFI E-23 in Canada, and who bids in Quebec: six free lists
+# Federal AI, IT contracts, CPCSC and OSFI E-23 in Canada, and who bids in Quebec: seven free lists
 
 Compiled by [WhiteGlove Labs](https://www.whiteglovelabs.ai) in Ottawa from public records; the E-23 inventory is a sample of our own. English and French files hold the same rows, in UTF-8.
 
-*Cinq listes tirées de dossiers publics et un exemple d'inventaire E-23. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
+*Six listes tirées de dossiers publics et un exemple d'inventaire E-23. Les fichiers `-fr.csv` contiennent les mêmes lignes en français.*
 
 ## Federal AI, data and cloud tenders open now
 
@@ -35,6 +35,14 @@ The same inventory as a workbook that works out the rating, the missing fields a
 Every firm on [Canada's AI Source List](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/list-interested-artificial-intelligence-ai-suppliers.html), page dated December 1, 2026, with its band and the federal contracts disclosed under its name: how many, how many since July 2019, and the date of the latest. The match is by name, so a firm that sells under another name can show none. WhiteGlove Labs is on the list (Band 3).
 
 What the list shows: [one public contract cites the AI Source List](https://www.whiteglovelabs.ai/insights/ai-source-list-contracts?utm_source=github&utm_medium=repository&utm_campaign=marketing-94).
+
+## 135 federal supplier lists open to new firms
+
+`federal-supplier-lists-en.csv`, `federal-supplier-lists-fr.csv`
+
+Every supply arrangement and source list that stood open to any firm meeting its terms on December 26, 2026, from the [CanadaBuys tender files](https://open.canada.ca/data/en/dataset/6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2), with its number, buyer, last day and the public tenders that named it from April 1, 2025 to December 24, 2026. Lists kept for Indigenous businesses, marked selective or with dates that disagree are left out. A list without a number that tenders can cite says so instead of showing a count. A department can also invite firms without a public tender, so a low count is not proof of little work.
+
+What the list shows: [5 of the 135 lists carry 74% of the tenders](https://www.whiteglovelabs.ai/insights/federal-supplier-lists?utm_source=github&utm_medium=repository&utm_campaign=marketing-129). The lists open today, by trade: [federal supplier lists](https://www.whiteglovelabs.ai/open-bids/supplier-lists?utm_source=github&utm_medium=repository&utm_campaign=marketing-129).
 
 ## Who bids on Quebec public tenders, by trade
 
